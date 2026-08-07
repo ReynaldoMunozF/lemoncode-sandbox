@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container-1 {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.box {
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+}
+
+.box span {
+  font-size: 12px;
+  color: white;
+}
+
+.red .base-color {
+  background-color: #f44336;
+}
+.red .darken-1 {
+  background-color: #f21f0f;
+}
+.red .lighten-1 {
+  background-color: #f6675d;
+}
+.red .darken-2 {
+  background-color: #cd180b;
+}
+.red .lighten-2 {
+  background-color: #f88b83;
+}
+.red .darken-3 {
+  background-color: #a61409;
+}
+.red .lighten-3 {
+  background-color: #fab0aa;
+}
+.red .darken-4 {
+  background-color: #800f07;
+}
+.red .lighten-4 {
+  background-color: #fcd4d1;
+}
+
+.blue .base-color {
+  background-color: #3f51b5;
+}
+.blue .darken-1 {
+  background-color: #344397;
+}
+.blue .lighten-1 {
+  background-color: #5869c5;
+}
+.blue .darken-2 {
+  background-color: #2a3678;
+}
+.blue .lighten-2 {
+  background-color: #7684cf;
+}
+.blue .darken-3 {
+  background-color: #1f285a;
+}
+.blue .lighten-3 {
+  background-color: #949fda;
+}
+.blue .darken-4 {
+  background-color: #151b3c;
+}
+.blue .lighten-4 {
+  background-color: #b3bae4;
+}
+
+.green .base-color {
+  background-color: #4caf50;
+}
+.green .darken-1 {
+  background-color: #409343;
+}
+.green .lighten-1 {
+  background-color: #67bd6a;
+}
+.green .darken-2 {
+  background-color: #337636;
+}
+.green .lighten-2 {
+  background-color: #83c986;
+}
+.green .darken-3 {
+  background-color: #275a29;
+}
+.green .lighten-3 {
+  background-color: #a0d6a2;
+}
+.green .darken-4 {
+  background-color: #1b3d1c;
+}
+.green .lighten-4 {
+  background-color: #bce2be;
+}
+
+/*# sourceMappingURL=styles.css.map */
